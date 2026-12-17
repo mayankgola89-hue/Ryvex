@@ -58,7 +58,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
     setPinCode(profile?.pinCode || '');
 
     fetch('/api/razorpay/config')
-      .then((r) => r.json())
+      .then((r) => (r.ok ? r.json() : { configured: false }))
       .then((d: { configured?: boolean }) => setRazorpayReady(Boolean(d.configured)))
       .catch(() => setRazorpayReady(false));
   }, [open, profile, user]);

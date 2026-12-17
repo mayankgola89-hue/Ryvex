@@ -6,14 +6,18 @@ import type {
   SiteConfig,
 } from '../types/store';
 
-export const IMG_HERO_MODEL = '/src/assets/images/hero_campaign_model_1797421988393.jpg';
-export const IMG_OBSIDIAN_HOODIE = '/src/assets/images/product_obsidian_hoodie_1797421989725.jpg';
-export const IMG_BONE_TEE = '/src/assets/images/product_bone_tee_1797421989834.jpg';
-export const IMG_CARGO_TROUSERS = '/src/assets/images/product_cargo_trousers_1797421990568.jpg';
-export const IMG_SILVER_BOMBER = '/src/assets/images/product_silver_bomber_1797421991211.jpg';
-export const IMG_CAMPAIGN_WIDE = '/src/assets/images/campaign_editorial_wide_1797421992601.jpg';
-export const IMG_RYVEX_IDENTITY = '/assets/aistudio/RYVEX__Futuristic_Streetwear_Identity_e3df5731.png';
-export const IMG_RYVEX_MOODBOARD = '/assets/aistudio/RYVEX_Futuristic_Streetwear_Moodboard_52d1328e.png';
+const BASE = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
+export const IMG_HERO_MODEL = `${BASE}src/assets/images/hero_campaign_model_1797421988393.jpg`;
+export const IMG_OBSIDIAN_HOODIE = `${BASE}src/assets/images/product_obsidian_hoodie_1797421989725.jpg`;
+export const IMG_BONE_TEE = `${BASE}src/assets/images/product_bone_tee_1797421989834.jpg`;
+export const IMG_CARGO_TROUSERS = `${BASE}src/assets/images/product_cargo_trousers_1797421990568.jpg`;
+export const IMG_SILVER_BOMBER = `${BASE}src/assets/images/product_silver_bomber_1797421991211.jpg`;
+export const IMG_CAMPAIGN_WIDE = `${BASE}src/assets/images/campaign_editorial_wide_1797421992601.jpg`;
+export const IMG_RYVEX_IDENTITY = `${BASE}assets/aistudio/RYVEX__Futuristic_Streetwear_Identity_e3df5731.png`;
+export const IMG_RYVEX_MOODBOARD = `${BASE}assets/aistudio/RYVEX_Futuristic_Streetwear_Moodboard_52d1328e.png`;
 
 export const DEFAULT_SITE_CONFIG: SiteConfig = {
   heroTitle: "NOT JUST FASHION. IT'S AN IDENTITY.",

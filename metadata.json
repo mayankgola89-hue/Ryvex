@@ -1,0 +1,6 @@
+{
+  "name": "RYVEX",
+  "description": "RYVEX — Immersive 3D Luxury Streetwear & Modern Fashion Store",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
